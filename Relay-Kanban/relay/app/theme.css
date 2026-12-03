@@ -1,0 +1,31 @@
+@font-face {
+  font-family: "Red Hat Display";
+  font-style: normal;
+  font-weight: 300 900;
+  font-display: swap;
+  src: url("/fonts/red-hat-display.woff2") format("woff2");
+}
+:root {
+  color-scheme: dark;
+  --bg-0: #04070f;
+  --bg-1: #0a1226;
+  --bg-2: #0f1a33;
+  --glass: rgb(255 255 255 / 5%);
+  --line: rgb(255 255 255 / 8%);
+  --highlight: inset 0 1px 0 rgb(255 255 255 / 8%);
+  --shadow: 0 18px 60px rgb(0 0 0 / 50%);
+  --blue: #3b82f6;
+  --hover: #5b9bff;
+  --pressed: #2f6fe0;
+  --red: #e5322d;
+  --amber: #f5b21a;
+  --ice: #f4f7ff;
+  --muted: #8a97b5;
+  --dim: #5e6b8a;
+  --pill: 999px;
+  --card: 20px;
+  --panel: 30px;
+  --ease: cubic-bezier(0.2, 0.8, 0.25, 1.15);
+  font-family: "Red Hat Display", Inter, system-ui, sans-serif;
+  color: var(--ice);
+}
